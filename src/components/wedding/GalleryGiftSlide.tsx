@@ -155,16 +155,7 @@ export default function GalleryGiftSlide() {
               <Gift className="h-3.5 w-3.5" aria-hidden />
               Wedding Gift
             </p>
-            <h2 className="mt-2 font-script text-4xl text-[#7d4653]">
-              Tanda Kasih
-            </h2>
           </header>
-
-          <p className="mt-4 text-[15px] leading-relaxed text-[#7d4653]/90">
-            Doa restu anda merupakan karunia yang sangat berarti bagi kami, dan
-            jika memberi adalah tanda kasih, anda dapat memberikan kado secara
-            online.
-          </p>
 
           <Button
             onClick={() => setShowGift((v) => !v)}
