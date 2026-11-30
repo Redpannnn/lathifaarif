@@ -130,7 +130,7 @@ export default function Invitation() {
           {/* Slide 5 — counting days + countdown di border atas video */}
           <CountdownSlide />
 
-                    {/* Slide 6 — akad nikah & resepsi (dengan tombol Google Maps) */}
+          {/* Slide 6 — akad nikah & resepsi (dengan tombol Google Maps) */}
           <EventSlide
             src={ASSET.event}
             alt="Akad nikah dan resepsi"
