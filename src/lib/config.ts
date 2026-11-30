@@ -29,7 +29,7 @@ export const ASSET = {
   /** Kartu penutup (slide 9) */
   closing: `${BASE}/SLIDE9P5.jpg`,
   /** Lagu latar (auto play saat slide 2 dibuka) */
-  music: "/music/mabroukalina.mp3",
+  music: "/music/ramysabry.mp3",
 };
 
 /** Foto galeri (preview besar + thumbnail kecil). */
