@@ -34,11 +34,15 @@ export const ASSET = {
 
 /** Foto galeri (preview besar + thumbnail kecil). */
 export const GALLERY_PHOTOS = [
+  `${BASE}/p11.jpg`,
   `${BASE}/p10.jpg`,
   `${BASE}/p9.jpg`,
   `${BASE}/p8.jpg`,
   `${BASE}/p7.jpg`,
 ];
+
+/** Link Google Maps lokasi acara (dipakai tombol di slide akad & resepsi). */
+export const MAPS_URL = "https://maps.app.goo.gl/1wRjP8BxJYA4L5M96";
 
 export const WEDDING = {
   couple: "Maestro & Farida",
