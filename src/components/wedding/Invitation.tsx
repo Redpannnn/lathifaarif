@@ -13,15 +13,15 @@ import MusicToggle from "./MusicToggle";
 
 /**
  * Urutan slide:
- *  1. Cover (SLIDE-1.mp4) — fixed overlay, hilang permanen setelah dibuka
- *  2. SLIDE-2.mp4 — pembuka, musik auto-play mulai di sini
- *  3. slide3.jpg — kartu ayat QS. Ar-Rum: 21
- *  4. slide4.jpg — the groom & the bride
- *  5. SLIDE-5.mp4 — counting days + countdown di border atas
- *  6. slide6.jpg — akad & resepsi
+ *  1. Cover (SLIDE1P2.mp4) — fixed overlay, hilang permanen setelah dibuka
+ *  2. SLIDE2P2-2.mp4 — pembuka, musik auto-play mulai di sini
+ *  3. SLIDE3P2.mp4 — kartu ayat QS. Ar-Rum: 21
+ *  4. SLIDE4P2.jpg — the groom & the bride
+ *  5. SLIDE5P2.mp4 — counting days + countdown di border atas
+ *  6. SLIDE6P2.jpg — akad & resepsi
  *  7. BG.jpg — our gallery + wedding gift
  *  8. BG.jpg — RSVP & ucapan
- *  9. slide9.jpg — penutup
+ *  9. SLIDE9P2.jpg — penutup
  *
  * Dari slide 2 sampai akhir cukup di-scroll ke bawah.
  */

@@ -13,21 +13,21 @@ const BASE = "/assets/wedding";
 
 export const ASSET = {
   /** Video cover (slide 1) — amplop */
-  cover: `${BASE}/SLIDE-1.mp4`,
+  cover: `${BASE}/SLIDE1P2.mp4`,
   /** Video pembuka (slide 2) — QS. Ar-Rum: 21 */
-  opening: `${BASE}/SLIDE-2.mp4`,
+  opening: `${BASE}/SLIDE2P2.mp4`,
   /** Kartu ayat (slide 3) */
-  quote: `${BASE}/slide3.jpg`,
+  quote: `${BASE}/SLIDE3P2.mp4`,
   /** Kartu mempelai (slide 4) */
-  couple: `${BASE}/slide4.jpg`,
+  couple: `${BASE}/SLIDE4P2.jpg`,
   /** Video save the date (slide 5) — ada border/frame ornamental di atas */
-  saveTheDate: `${BASE}/SLIDE-5.mp4`,
+  saveTheDate: `${BASE}/SLIDE5P2.mp4`,
   /** Kartu akad & resepsi (slide 6) */
-  event: `${BASE}/slide6.jpg`,
+  event: `${BASE}/SLIDE6P2.jpg`,
   /** Background galeri & gift (slide 7) + RSVP (slide 8) */
   wallpaper: `${BASE}/BG.jpg`,
   /** Kartu penutup (slide 9) */
-  closing: `${BASE}/slide9.jpg`,
+  closing: `${BASE}/SLIDE9P2.jpg`,
   /** Lagu latar (auto play saat slide 2 dibuka) */
   music: "/music/tiaraanidini.mp3",
 };
