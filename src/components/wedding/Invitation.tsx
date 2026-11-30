@@ -7,6 +7,7 @@ import CoverSlide from "./CoverSlide";
 import VideoSlide from "./VideoSlide";
 import ImageSlide from "./ImageSlide";
 import CountdownSlide from "./CountdownSlide";
+import EventSlide from "./EventSlide";
 import GalleryGiftSlide from "./GalleryGiftSlide";
 import RsvpSlide from "./RsvpSlide";
 import MusicToggle from "./MusicToggle";
@@ -129,12 +130,26 @@ export default function Invitation() {
           {/* Slide 5 — counting days + countdown di border atas video */}
           <CountdownSlide />
 
-          {/* Slide 6 — akad nikah & resepsi */}
-          <ImageSlide
+                    {/* Slide 6 — akad nikah & resepsi (dengan tombol Google Maps) */}
+          <EventSlide
             src={ASSET.event}
             alt="Akad nikah dan resepsi"
             imgWidth={1080}
             imgHeight={2420}
+            buttons={[
+              {
+                event: "Akad Nikah",
+                href: MAPS_URL,
+                topPercent: 44.6,
+                leftPercent: 48.7,
+              },
+              {
+                event: "Resepsi",
+                href: MAPS_URL,
+                topPercent: 92.1,
+                leftPercent: 49.8,
+              },
+            ]}
           />
 
           {/* Slide 7 — our gallery + wedding gift */}
