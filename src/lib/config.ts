@@ -17,7 +17,7 @@ export const ASSET = {
   /** Video pembuka (slide 2) — QS. Ar-Rum: 21 */
   opening: `${BASE}/SLIDE2P2.mp4`,
   /** Kartu ayat (slide 3) */
-  quote: `${BASE}/SLIDE3P2.mp4`,
+  quote: `${BASE}/SLIDE3P3.JPG`,
   /** Kartu mempelai (slide 4) */
   couple: `${BASE}/SLIDE4P2.jpg`,
   /** Video save the date (slide 5) — ada border/frame ornamental di atas */
@@ -34,10 +34,13 @@ export const ASSET = {
 
 /** Foto galeri (preview besar + thumbnail kecil). */
 export const GALLERY_PHOTOS = [
-  `${BASE}/p10.jpg`,
-  `${BASE}/p9.jpg`,
-  `${BASE}/p8.jpg`,
-  `${BASE}/p7.jpg`,
+  `${BASE}/PICT1.jpg`,
+  `${BASE}/PICT2.jpg`,
+  `${BASE}/PICT3.jpg`,
+  `${BASE}/PICT4.jpg`,
+  `${BASE}/PICT5.jpg`,
+  `${BASE}/PICT6.jpg`,
+  `${BASE}/PICT7.jpg`,
 ];
 
 export const WEDDING = {
