@@ -13,7 +13,7 @@ const BASE = "/assets/wedding";
 
 export const ASSET = {
   /** Video cover (slide 1) — amplop */
-  cover: `${BASE}/SLIDE1P7.mp4`,
+  cover: `${BASE}/SLIDE1P8.mp4`,
   /** Video pembuka (slide 2) — QS. Ar-Rum: 21 */
   opening: `${BASE}/SLIDE2P6.mp4`,
   /** Kartu ayat (slide 3) */
