@@ -62,35 +62,26 @@ export const WEDDING = {
 };
 
 /**
- * Daftar hadiah online — GANTI dengan rekening asli kalian.
+ * Daftar hadiah online.
  * Format: { platform, account, holder }
- * Opsional: address → alamat kirim kado, tampil di bawah "a.n."
- * (kalau rekeningnya nggak mau dikasih alamat, address-nya nggak usah diisi)
  */
 export type Gift = {
   platform: string;
   account: string;
   holder: string;
-  address?: string;
 };
 
 export const GIFTS: Gift[] = [
-  { platform: "BCA", account: "1234567890", holder: "Maestro Ade Pratama" },
-  {
-    platform: "Mandiri",
-    account: "0987654321",
-    holder: "Farida Septiani",
-    address:
-      "Jl. Supriyadi RT 10 RW 02, Ds. Margoagung, Kec. Sumberrejo, Kab. Bojonegoro, Jawa Timur",
-  },
-  {
-    platform: "DANA",
-    account: "0812xxxxxxx",
-    holder: "Farida Septiani",
-    address:
-      "Jl. Supriyadi RT 10 RW 02, Ds. Margoagung, Kec. Sumberrejo, Kab. Bojonegoro, Jawa Timur",
-  },
+  { platform: "BRI", account: "2218 0100 6379 505", holder: "Lathifa" },
+  { platform: "ShopeePay", account: "085336942079", holder: "faaa.fa" },
+  { platform: "DANA", account: "085336942079", holder: "Siti Latifatur Rohmah" },
+  { platform: "OVO", account: "085336942079", holder: "Lathifa" },
+  { platform: "Gopay", account: "089660040206", holder: "Lathifa" },
 ];
+
+/** Alamat kirim kado fisik — tampil di bawah daftar rekening. */
+export const GIFT_ADDRESS =
+  "Jl. Supriyadi, RT 10, RW 02, Ds. Margoagung, Kec. Sumberrejo, Kab. Bojonegoro, Jawa Timur";
 
 /**
  * Posisi area countdown di video SLIDE-5.mp4 (1080x1920).
