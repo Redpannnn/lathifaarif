@@ -23,9 +23,9 @@ export const ASSET = {
   /** Video save the date (slide 5) — ada border/frame ornamental di atas */
   saveTheDate: `${BASE}/SLIDE5P6.mp4`,
   /** Kartu akad & resepsi (slide 6) */
-  event: `${BASE}/SLIDE6P8.jpg`,
+  event: `${BASE}/SLIDE6P10.jpg`,
   /** Background galeri & gift (slide 7) + RSVP (slide 8) */
-  wallpaper: `${BASE}/BG.jpg`,
+  wallpaper: `${BASE}/BGP2.jpg`,
   /** Kartu penutup (slide 9) */
   closing: `${BASE}/SLIDE9P11.jpg`,
   /** Lagu latar (auto play saat slide 2 dibuka) */
