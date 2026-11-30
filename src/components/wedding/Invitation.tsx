@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { ASSET } from "@/lib/config";
+import { ASSET, MAPS_URL } from "@/lib/config";
 import CoverSlide from "./CoverSlide";
 import VideoSlide from "./VideoSlide";
 import ImageSlide from "./ImageSlide";
