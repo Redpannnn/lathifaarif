@@ -68,6 +68,20 @@ export default function Invitation() {
     };
   }, [opened]);
 
+  // Matiin scroll restoration bawaan browser (Chrome menyimpan posisi
+  // scroll terakhir — misal pas lo terakhir tes di slide 6 — lalu
+  // "melepas"-nya begitu body bisa di-scroll lagi → loncat slide).
+  useEffect(() => {
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  }, []);
+
+  // Begitu undangan dibuka, PAKSA mulai dari paling atas (slide 2).
+  // Dipanggil lagi di sini karena saat handleOpen jalan, konten slide
+  // belum tentu sudah ter-mount di DOM.
+  useEffect(() => {
+    if (opened) window.scrollTo(0, 0);
+  }, [opened]);
+
   const startMusic = () => {
     const audio = audioRef.current;
     if (!audio) return;
@@ -80,6 +94,9 @@ export default function Invitation() {
   };
 
   const handleOpen = () => {
+    // Nonaktifkan restore scroll SEBELUM body di-unlock, biar browser
+    // tidak melempar posisi ke slide terakhir yang pernah dibuka.
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     setOpened(true);
     window.scrollTo(0, 0);
     startMusic(); // user gesture dari tombol → autoplay diizinkan browser
