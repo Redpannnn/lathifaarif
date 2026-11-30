@@ -196,9 +196,15 @@ export default function GalleryGiftSlide() {
                     <p className="truncate text-[15px] font-semibold tabular-nums text-[#7d4653]">
                       {g.account}
                     </p>
-                    <p className="truncate text-xs text-[#7d4653]/70">
+                      <p className="truncate text-xs text-[#7d4653]/70">
                       a.n. {g.holder}
                     </p>
+                    {/* Alamat kirim kado (opsional, dari config GIFTS) */}
+                    {g.address && (
+                      <p className="mt-1 text-xs leading-relaxed text-[#7d4653]/70">
+                        {g.address}
+                      </p>
+                    )}
                   </div>
                   <Button
                     variant="outline"
