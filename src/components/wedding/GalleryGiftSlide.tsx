@@ -11,9 +11,10 @@ import {
   Gift,
   Heart,
   Image as ImageIcon,
+  MapPin,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { ASSET, GALLERY_PHOTOS, GIFTS } from "@/lib/config";
+import { ASSET, GALLERY_PHOTOS, GIFT_ADDRESS, GIFTS } from "@/lib/config";
 
 /**
  * Slide 7 — Our Gallery + Wedding Gift.
@@ -180,6 +181,7 @@ export default function GalleryGiftSlide() {
 
           {/* Daftar rekening — bisa hide/unhide */}
           {showGift && (
+            <>
             <ul className="animate-fade-in mt-6 space-y-3 text-left">
               {GIFTS.map((g, i) => (
                 <li
@@ -196,15 +198,9 @@ export default function GalleryGiftSlide() {
                     <p className="truncate text-[15px] font-semibold tabular-nums text-[#7d4653]">
                       {g.account}
                     </p>
-                      <p className="truncate text-xs text-[#7d4653]/70">
+                    <p className="truncate text-xs text-[#7d4653]/70">
                       a.n. {g.holder}
                     </p>
-                    {/* Alamat kirim kado (opsional, dari config GIFTS) */}
-                    {g.address && (
-                      <p className="mt-1 text-xs leading-relaxed text-[#7d4653]/70">
-                        {g.address}
-                      </p>
-                    )}
                   </div>
                   <Button
                     variant="outline"
@@ -218,6 +214,20 @@ export default function GalleryGiftSlide() {
                 </li>
               ))}
             </ul>
+
+            {/* Alamat kirim kado fisik (dari config GIFT_ADDRESS) */}
+            {GIFT_ADDRESS && (
+              <div className="animate-fade-in mt-4 rounded-2xl border border-[#9d5c63]/20 bg-[#fdf4f5] px-4 py-3 text-left">
+                <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-[#b58f96]">
+                  <MapPin className="h-3.5 w-3.5" aria-hidden />
+                  Alamat Kirim Kado
+                </p>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#7d4653]">
+                  {GIFT_ADDRESS}
+                </p>
+              </div>
+            )}
+            </>
           )}
 
           <p className="mt-6 flex items-center justify-center gap-1.5 text-xs text-[#b58f96]">
