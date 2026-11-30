@@ -17,7 +17,7 @@ export const ASSET = {
   /** Video pembuka (slide 2) — QS. Ar-Rum: 21 */
   opening: `${BASE}/SLIDE2P6.mp4`,
   /** Kartu ayat (slide 3) */
-  quote: `${BASE}/SLIDE3P8.jpg`,
+  quote: `${BASE}/SLIDE3P10.jpg`,
   /** Kartu mempelai (slide 4) */
   couple: `${BASE}/SLIDE4P8.jpg`,
   /** Video save the date (slide 5) — ada border/frame ornamental di atas */
@@ -27,7 +27,7 @@ export const ASSET = {
   /** Background galeri & gift (slide 7) + RSVP (slide 8) */
   wallpaper: `${BASE}/BG.jpg`,
   /** Kartu penutup (slide 9) */
-  closing: `${BASE}/SLIDE9P10.jpg`,
+  closing: `${BASE}/SLIDE9P11.jpg`,
   /** Lagu latar (auto play saat slide 2 dibuka) */
   music: "/music/ramysabry.mp3",
 };
