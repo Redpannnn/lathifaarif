@@ -34,11 +34,11 @@ export const ASSET = {
 
 /** Foto galeri (preview besar + thumbnail kecil). */
 export const GALLERY_PHOTOS = [
-  `${BASE}/p11.jpg`,
-  `${BASE}/p10.jpg`,
-  `${BASE}/p9.jpg`,
-  `${BASE}/p8.jpg`,
-  `${BASE}/p7.jpg`,
+  `${BASE}/P1P2.jpg`,
+  `${BASE}/P2P2.jpg`,
+  `${BASE}/P3P2.jpg`,
+  `${BASE}/P4P2.jpg`,
+  `${BASE}/P5P2.jpg`,
 ];
 
 /** Link Google Maps lokasi acara (dipakai tombol di slide akad & resepsi). */
