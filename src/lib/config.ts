@@ -27,7 +27,7 @@ export const ASSET = {
   /** Background galeri & gift (slide 7) + RSVP (slide 8) */
   wallpaper: `${BASE}/BGP2.jpg`,
   /** Kartu penutup (slide 9) */
-  closing: `${BASE}/SLIDE9P11.jpg`,
+  closing: `${BASE}/SLIDE9P12.jpg`,
   /** Lagu latar (auto play saat slide 2 dibuka) */
   music: "/music/ramysabry.mp3",
 };
