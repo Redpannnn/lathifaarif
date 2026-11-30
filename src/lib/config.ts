@@ -64,11 +64,32 @@ export const WEDDING = {
 /**
  * Daftar hadiah online — GANTI dengan rekening asli kalian.
  * Format: { platform, account, holder }
+ * Opsional: address → alamat kirim kado, tampil di bawah "a.n."
+ * (kalau rekeningnya nggak mau dikasih alamat, address-nya nggak usah diisi)
  */
-export const GIFTS = [
+export type Gift = {
+  platform: string;
+  account: string;
+  holder: string;
+  address?: string;
+};
+
+export const GIFTS: Gift[] = [
   { platform: "BCA", account: "1234567890", holder: "Maestro Ade Pratama" },
-  { platform: "Mandiri", account: "0987654321", holder: "Farida Septiani" },
-  { platform: "DANA", account: "0812xxxxxxx", holder: "Farida Septiani" },
+  {
+    platform: "Mandiri",
+    account: "0987654321",
+    holder: "Farida Septiani",
+    address:
+      "Jl. Supriyadi RT 10 RW 02, Ds. Margoagung, Kec. Sumberrejo, Kab. Bojonegoro, Jawa Timur",
+  },
+  {
+    platform: "DANA",
+    account: "0812xxxxxxx",
+    holder: "Farida Septiani",
+    address:
+      "Jl. Supriyadi RT 10 RW 02, Ds. Margoagung, Kec. Sumberrejo, Kab. Bojonegoro, Jawa Timur",
+  },
 ];
 
 /**
