@@ -13,34 +13,31 @@ const BASE = "/assets/wedding";
 
 export const ASSET = {
   /** Video cover (slide 1) — amplop */
-  cover: `${BASE}/SLIDE1P2.mp4`,
+  cover: `${BASE}/SLIDE1P4.mp4`,
   /** Video pembuka (slide 2) — QS. Ar-Rum: 21 */
-  opening: `${BASE}/SLIDE2P2.mp4`,
+  opening: `${BASE}/SLIDE2P4.mp4`,
   /** Kartu ayat (slide 3) */
-  quote: `${BASE}/SLIDE3P3.JPG`,
+  quote: `${BASE}/SLIDE3P4.jpg`,
   /** Kartu mempelai (slide 4) */
-  couple: `${BASE}/SLIDE4P2.jpg`,
+  couple: `${BASE}/SLIDE4P4.jpg`,
   /** Video save the date (slide 5) — ada border/frame ornamental di atas */
-  saveTheDate: `${BASE}/SLIDE5P2.mp4`,
+  saveTheDate: `${BASE}/SLIDE5P4.mp4`,
   /** Kartu akad & resepsi (slide 6) */
-  event: `${BASE}/SLIDE6P2.jpg`,
+  event: `${BASE}/SLIDE6P4.jpg`,
   /** Background galeri & gift (slide 7) + RSVP (slide 8) */
   wallpaper: `${BASE}/BG.jpg`,
   /** Kartu penutup (slide 9) */
-  closing: `${BASE}/SLIDE9P2.jpg`,
+  closing: `${BASE}/SLIDE9P4.jpg`,
   /** Lagu latar (auto play saat slide 2 dibuka) */
-  music: "/music/tiaraanidini.mp3",
+  music: "/music/mabroukalina.mp3",
 };
 
 /** Foto galeri (preview besar + thumbnail kecil). */
 export const GALLERY_PHOTOS = [
-  `${BASE}/PICT1.jpg`,
-  `${BASE}/PICT2.jpg`,
-  `${BASE}/PICT3.jpg`,
-  `${BASE}/PICT4.jpg`,
-  `${BASE}/PICT5.jpg`,
-  `${BASE}/PICT6.jpg`,
-  `${BASE}/PICT7.jpg`,
+  `${BASE}/p10.jpg`,
+  `${BASE}/p9.jpg`,
+  `${BASE}/p8.jpg`,
+  `${BASE}/p7.jpg`,
 ];
 
 export const WEDDING = {
