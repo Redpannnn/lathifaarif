@@ -45,20 +45,20 @@ export const GALLERY_PHOTOS = [
 export const MAPS_URL = "https://maps.app.goo.gl/1wRjP8BxJYA4L5M96";
 
 export const WEDDING = {
-  couple: "Maestro & Farida",
-  monogram: "M & F",
-  groomShort: "Maestro",
-  brideShort: "Farida",
-  groomFull: "Maestro Ade Pratama",
-  brideFull: "Farida Septiani",
-  groomParents: "Bapak Arif & Ibu Dewi",
-  brideParents: "Bapak Anto & Ibu Umi",
+  couple: "Lathifa & Arif",
+  monogram: "L & A",
+  groomShort: "Arif",
+  brideShort: "Lathifa",
+  groomFull: "Muhammad Arif",
+  brideFull: "Siti Lathifa",
+  groomParents: "(Alm) Bapak Rodli & Ibu Lum'atut Durroh",
+  brideParents: "(Alm) Bapak Muntari & Ibu Siti Sa'adah",
   /** Target countdown — akad nikah, Selasa 27 Juli 2027 pukul 09.00 WIB */
-  dateISO: "2027-07-27T09:00:00+07:00",
-  dateLabel: "Selasa, 27 Juli 2027",
+  dateISO: "2027-03-16T09:00:00+07:00",
+  dateLabel: "Selasa, 16 Maret 2027",
   timeLabel: "Pukul 09.00 - Selesai",
   venue: "Rumah Mempelai Wanita",
-  address: "Watukebo, Wongsorejo, Banyuwangi",
+  address: "Jl. Supriyadi, RT 10 RW O2, Ds. Margoagung, Kec. Sumberrejo, Kab. Bojonegoro, Jawa Timur",
 };
 
 /**
