@@ -13,21 +13,21 @@ const BASE = "/assets/wedding";
 
 export const ASSET = {
   /** Video cover (slide 1) — amplop */
-  cover: `${BASE}/SLIDE1P4.mp4`,
+  cover: `${BASE}/SLIDE1P5.mp4`,
   /** Video pembuka (slide 2) — QS. Ar-Rum: 21 */
-  opening: `${BASE}/SLIDE2P4.mp4`,
+  opening: `${BASE}/SLIDE2P5.mp4`,
   /** Kartu ayat (slide 3) */
-  quote: `${BASE}/SLIDE3P4.jpg`,
+  quote: `${BASE}/SLIDE3P5.jpg`,
   /** Kartu mempelai (slide 4) */
-  couple: `${BASE}/SLIDE4P4.jpg`,
+  couple: `${BASE}/SLIDE4P5.jpg`,
   /** Video save the date (slide 5) — ada border/frame ornamental di atas */
-  saveTheDate: `${BASE}/SLIDE5P4.mp4`,
+  saveTheDate: `${BASE}/SLIDE5P5.mp4`,
   /** Kartu akad & resepsi (slide 6) */
-  event: `${BASE}/SLIDE6P4.jpg`,
+  event: `${BASE}/SLIDE6P5.jpg`,
   /** Background galeri & gift (slide 7) + RSVP (slide 8) */
   wallpaper: `${BASE}/BG.jpg`,
   /** Kartu penutup (slide 9) */
-  closing: `${BASE}/SLIDE9P4.jpg`,
+  closing: `${BASE}/SLIDE9P5.jpg`,
   /** Lagu latar (auto play saat slide 2 dibuka) */
   music: "/music/mabroukalina.mp3",
 };
