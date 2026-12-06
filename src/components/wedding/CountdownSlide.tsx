@@ -9,8 +9,8 @@ const LABELS = ["Hari", "Jam", "Menit", "Detik"];
 
 /**
  * Slide 5 — Save The Date (video + countdown).
- * Section mengikuti rasio asli video sehingga overlay countdown
- * (posisi persen) tetap menempel pada posisinya di berbagai ukuran layar.
+ * Dimensi disamakan (1080x1920) agar rasio dan reservasi ruangnya
+ * konsisten dengan slide lain.
  */
 export default function CountdownSlide() {
   const sectionRef = useRef<HTMLElement | null>(null);
@@ -39,11 +39,13 @@ export default function CountdownSlide() {
     >
       <video
         src={ASSET.saveTheDate}
+        width={COUNTDOWN_BOX.videoW}
+        height={COUNTDOWN_BOX.videoH}
         muted
         loop
         playsInline
         preload="auto"
-        className="block h-auto w-full"
+        className="block aspect-[1080/1920] h-auto w-full"
       />
 
       {/* Countdown Hari / Jam / Menit / Detik */}
