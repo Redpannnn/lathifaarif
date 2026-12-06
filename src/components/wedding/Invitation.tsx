@@ -138,16 +138,16 @@ export default function Invitation() {
                 {
                   event: "Akad Nikah",
                   href: MAPS_URL,
-                  topPercent: 36.4,
+                  topPercent: 37.2,
                   leftPercent: 48.7,
-                  scale: 0.85,
+                  scale: 0.65,
                 },
                 {
                   event: "Resepsi",
                   href: MAPS_URL,
                   topPercent: 84.5,
                   leftPercent: 49.8,
-                  scale: 0.85,
+                  scale: 0.65,
                 },
               ]}
             />
