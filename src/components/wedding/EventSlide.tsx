@@ -24,8 +24,8 @@ type EventSlideProps = {
 
 /**
  * Slide 6 — kartu akad nikah & resepsi.
- * Memakai object-contain di dalam container h-svh supaya seluruh isi
- * kartu terlihat utuh dalam satu layar ponsel tanpa terpotong.
+ * Mengikuti tinggi natural gambar agar proporsi dan posisi tombol
+ * berbasis persen tetap sesuai dengan ukuran aset.
  */
 export default function EventSlide({
   src,
@@ -36,7 +36,7 @@ export default function EventSlide({
 }: EventSlideProps) {
   return (
     <section
-      className="relative h-svh w-full overflow-hidden bg-[#fdf0f1]"
+      className="relative w-full overflow-hidden bg-[#fdf0f1]"
       aria-label={alt}
     >
       <img
@@ -45,7 +45,7 @@ export default function EventSlide({
         loading="lazy"
         width={imgWidth}
         height={imgHeight}
-        className="block h-full w-full select-none object-contain"
+        className="block h-auto w-full select-none"
         draggable={false}
       />
 
