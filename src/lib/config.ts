@@ -4,30 +4,31 @@
  *  The Wedding of Maestro & Farida
  * ─────────────────────────────────────────────────────────────────
  *
- *  Semua asset di-serve lokal dari /public/assets/wedding biar
- *  100% pasti jalan (link jsDelivr buat SLIDE-5.mp4 rusak karena
- *  limit ukuran package 50MB). Kalau mau balik ke CDN tinggal
- *  ganti string di bawah.
+ *  Sebagian besar slide memakai jsDelivr CDN dari repo
+ *  Redpannnn/aset-memoraa, sedangkan wallpaper, musik, dan galeri
+ *  tetap memakai aset lokal di /public/assets/wedding.
  */
 const BASE = "/assets/wedding";
+const CDN_BASE =
+  "https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/LATHIFA-ARIF/Media";
 
 export const ASSET = {
   /** Video cover (slide 1) — amplop */
-  cover: `${BASE}/SLIDE1P8.mp4`,
+  cover: `${CDN_BASE}/SLIDE11.mp4`,
   /** Video pembuka (slide 2) — QS. Ar-Rum: 21 */
-  opening: `${BASE}/SLIDE2P6.mp4`,
+  opening: `${CDN_BASE}/SLIDE22.mp4`,
   /** Kartu ayat (slide 3) */
-  quote: `${BASE}/SLIDE3P10.jpg`,
+  quote: `${CDN_BASE}/SLIDE33.jpg`,
   /** Kartu mempelai (slide 4) */
-  couple: `${BASE}/SLIDE4P8.jpg`,
+  couple: `${CDN_BASE}/SLIDE44.jpg`,
   /** Video save the date (slide 5) — ada border/frame ornamental di atas */
-  saveTheDate: `${BASE}/SLIDE5P6.mp4`,
+  saveTheDate: `${CDN_BASE}/SLIDE55.mp4`,
   /** Kartu akad & resepsi (slide 6) */
-  event: `${BASE}/SLIDE6P10.jpg`,
+  event: `${CDN_BASE}/SLIDE66.jpg`,
   /** Background galeri & gift (slide 7) + RSVP (slide 8) */
   wallpaper: `${BASE}/BGP2.jpg`,
   /** Kartu penutup (slide 9) */
-  closing: `${BASE}/SLIDE9P12.jpg`,
+  closing: `${CDN_BASE}/SLIDE99.jpg`,
   /** Lagu latar (auto play saat slide 2 dibuka) */
   music: "/music/ramysabry.mp3",
 };
@@ -58,7 +59,8 @@ export const WEDDING = {
   dateLabel: "Selasa, 16 Maret 2027",
   timeLabel: "Pukul 09.00 - Selesai",
   venue: "Rumah Mempelai Wanita",
-  address: "Jl. Supriyadi, RT 10 RW O2, Ds. Margoagung, Kec. Sumberrejo, Kab. Bojonegoro, Jawa Timur",
+  address:
+    "Jl. Supriyadi, RT 10 RW O2, Ds. Margoagung, Kec. Sumberrejo, Kab. Bojonegoro, Jawa Timur",
 };
 
 /**
@@ -84,7 +86,7 @@ export const GIFT_ADDRESS =
   "Jl. Supriyadi, RT 10, RW 02, Ds. Margoagung, Kec. Sumberrejo, Kab. Bojonegoro, Jawa Timur";
 
 /**
- * Posisi area countdown di video SLIDE-5.mp4 (1080x1920).
+ * Posisi area countdown di video SLIDE55.mp4 (1080x1920).
  * Diukur dari frame video: border ornamental di atas,
  * area dalam border kira-kira x 20–80%, y 20–40%.
  * Semua nilai dalam persen terhadap ukuran natural video.
@@ -102,7 +104,7 @@ export const COUNTDOWN_BOX = {
   labelScale: 0.026,
 };
 
-/** Posisi overlay di video cover SLIDE-1.mp4 (1080x1920), dalam persen. */
+/** Posisi overlay di video cover SLIDE11.mp4 (1080x1920), dalam persen. */
 export const COVER_BOX = {
   videoW: 1080,
   videoH: 1920,
