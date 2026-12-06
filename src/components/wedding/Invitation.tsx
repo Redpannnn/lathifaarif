@@ -140,12 +140,14 @@ export default function Invitation() {
                   href: MAPS_URL,
                   topPercent: 36.4,
                   leftPercent: 48.7,
+                  scale: 0.85,
                 },
                 {
                   event: "Resepsi",
                   href: MAPS_URL,
                   topPercent: 84.5,
                   leftPercent: 49.8,
+                  scale: 0.85,
                 },
               ]}
             />
