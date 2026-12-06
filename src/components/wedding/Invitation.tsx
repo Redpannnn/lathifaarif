@@ -18,8 +18,8 @@ import MusicToggle from "./MusicToggle";
  *  2. SLIDE2P2-2.mp4 — pembuka, musik auto-play mulai di sini
  *  3. SLIDE3P2.mp4 — kartu ayat QS. Ar-Rum: 21
  *  4. SLIDE4P2.jpg — the groom & the bride
- *  5. SLIDE5P2.mp4 — counting days + countdown di border atas
- *  6. SLIDE6P2.jpg — akad & resepsi
+ *  5. SLIDE5P2.mp4 — counting days + countdown di border atas (1 layar penuh)
+ *  6. SLIDE6P2.jpg — akad & resepsi (1 layar penuh)
  *  7. BG.jpg — our gallery + wedding gift
  *  8. BG.jpg — RSVP & ucapan
  *  9. SLIDE9P2.jpg — penutup
@@ -144,30 +144,34 @@ export default function Invitation() {
             imgHeight={1920}
           />
 
-          {/* Slide 5 — counting days + countdown di border atas video */}
-          <CountdownSlide />
+          {/* Slide 5 — 1 layar penuh ponsel */}
+          <section className="relative h-svh w-full overflow-hidden">
+            <CountdownSlide />
+          </section>
 
-          {/* Slide 6 — akad nikah & resepsi (dengan tombol Google Maps) */}
-          <EventSlide
-            src={ASSET.event}
-            alt="Akad nikah dan resepsi"
-            imgWidth={1080}
-            imgHeight={2420}
-            buttons={[
-              {
-                event: "Akad Nikah",
-                href: MAPS_URL,
-                topPercent: 43.6,
-                leftPercent: 48.7,
-              },
-              {
-                event: "Resepsi",
-                href: MAPS_URL,
-                topPercent: 91.1,
-                leftPercent: 49.8,
-              },
-            ]}
-          />
+          {/* Slide 6 — 1 layar penuh ponsel */}
+          <section className="relative h-svh w-full overflow-hidden">
+            <EventSlide
+              src={ASSET.event}
+              alt="Akad nikah dan resepsi"
+              imgWidth={1080}
+              imgHeight={2420}
+              buttons={[
+                {
+                  event: "Akad Nikah",
+                  href: MAPS_URL,
+                  topPercent: 43.6,
+                  leftPercent: 48.7,
+                },
+                {
+                  event: "Resepsi",
+                  href: MAPS_URL,
+                  topPercent: 91.1,
+                  leftPercent: 49.8,
+                },
+              ]}
+            />
+          </section>
 
           {/* Slide 7 — our gallery + wedding gift */}
           <GalleryGiftSlide />
