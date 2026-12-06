@@ -22,9 +22,9 @@ export const ASSET = {
   /** Kartu mempelai (slide 4) */
   couple: `${CDN_BASE}/SLIDE44.jpg`,
   /** Video save the date (slide 5) — ada border/frame ornamental di atas */
-  saveTheDate: `${CDN_BASE}/SLIDE55.mp4`,
+  saveTheDate: `${CDN_BASE}/SLIDE55P2.mp4`,
   /** Kartu akad & resepsi (slide 6) */
-  event: `${CDN_BASE}/SLIDE66.jpg`,
+  event: `${CDN_BASE}/SLIDE66P2.jpg`,
   /** Background galeri & gift (slide 7) + RSVP (slide 8) */
   wallpaper: `${BASE}/BGP2.jpg`,
   /** Kartu penutup (slide 9) */
