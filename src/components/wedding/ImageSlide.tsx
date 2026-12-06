@@ -14,9 +14,6 @@ type ImageSlideProps = {
 /**
  * Section berisi gambar — ukuran page mengikuti ukuran gambar
  * (tinggi mengikuti rasio asli gambar, penuh lebar kolom).
- * Kalau imgWidth/imgHeight diisi, ruang di-reserve sejak awal
- * (width/height attribute → aspect-ratio) supaya section tidak
- * runtuh jadi 0px sebelum gambar selesai di-load.
  */
 export default function ImageSlide({
   src,
