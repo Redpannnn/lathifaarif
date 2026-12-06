@@ -22,14 +22,6 @@ type EventSlideProps = {
   buttons: MapButton[];
 };
 
-/**
- * Slide 6 — kartu akad nikah & resepsi (gambar SLIDE6P4.jpg).
- * Sama seperti ImageSlide, tapi ada tombol Google Maps kecil
- * yang menumpuk di bawah alamat masing-masing acara.
- *
- * Posisi tombol pakai persen terhadap ukuran gambar asli
- * (1080x2420), jadi ikut menskala mengikuti lebar layar.
- */
 export default function EventSlide({
   src,
   alt,
@@ -39,7 +31,7 @@ export default function EventSlide({
 }: EventSlideProps) {
   return (
     <section
-      className="relative w-full overflow-hidden bg-[#fdf0f1]"
+      className="relative h-svh w-full overflow-hidden bg-[#fdf0f1]"
       aria-label={alt}
     >
       <img
@@ -48,7 +40,7 @@ export default function EventSlide({
         loading="lazy"
         width={imgWidth}
         height={imgHeight}
-        className="block h-auto w-full select-none"
+        className="block h-full w-full select-none object-cover"
         draggable={false}
       />
 
