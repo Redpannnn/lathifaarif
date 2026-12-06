@@ -108,7 +108,7 @@ export default function Invitation() {
               src={ASSET.quote}
               alt="Ayat suci QS. Ar-Rum: 21"
               imgWidth={1080}
-              imgHeight={1070}
+              imgHeight={1920}
             />
           </div>
 
@@ -133,7 +133,7 @@ export default function Invitation() {
               src={ASSET.event}
               alt="Akad nikah dan resepsi"
               imgWidth={1080}
-              imgHeight={2420}
+              imgHeight={1920}
               buttons={[
                 {
                   event: "Akad Nikah",
