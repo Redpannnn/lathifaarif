@@ -22,6 +22,11 @@ type EventSlideProps = {
   buttons: MapButton[];
 };
 
+/**
+ * Slide 6 — kartu akad nikah & resepsi.
+ * Memakai object-contain di dalam container h-svh supaya seluruh isi
+ * kartu terlihat utuh dalam satu layar ponsel tanpa terpotong.
+ */
 export default function EventSlide({
   src,
   alt,
@@ -40,7 +45,7 @@ export default function EventSlide({
         loading="lazy"
         width={imgWidth}
         height={imgHeight}
-        className="block h-full w-full select-none object-cover"
+        className="block h-full w-full select-none object-contain"
         draggable={false}
       />
 
