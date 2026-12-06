@@ -20,11 +20,11 @@ export const ASSET = {
   /** Kartu ayat (slide 3) */
   quote: `${CDN_BASE}/SLIDE33.jpg`,
   /** Kartu mempelai (slide 4) */
-  couple: `${CDN_BASE}/SLIDE44P2.jpg`,
+  couple: `${CDN_BASE}/SLIDE44P3.jpg`,
   /** Video save the date (slide 5) — ada border/frame ornamental di atas */
   saveTheDate: `${CDN_BASE}/SLIDE55P2.mp4`,
   /** Kartu akad & resepsi (slide 6) */
-  event: `${CDN_BASE}/SLIDE66P2.jpg`,
+  event: `${CDN_BASE}/SLIDE66P3.jpg`,
   /** Background galeri & gift (slide 7) + RSVP (slide 8) */
   wallpaper: `${BASE}/BGP2.jpg`,
   /** Kartu penutup (slide 9) */
