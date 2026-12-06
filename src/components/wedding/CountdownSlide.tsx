@@ -7,12 +7,6 @@ import { useCountdown } from "@/hooks/use-countdown";
 const pad = (n: number) => String(n).padStart(2, "0");
 const LABELS = ["Hari", "Jam", "Menit", "Detik"];
 
-/**
- * Slide 5 — Save The Date (video + countdown).
- * Section mengikuti rasio asli video (1080/1920) sehingga
- * overlay countdown (posisi persen) selalu nempel di dalam
- * border ornamental di bagian atas video, di semua ukuran layar.
- */
 export default function CountdownSlide() {
   const sectionRef = useRef<HTMLElement | null>(null);
   const [w, setW] = useState(0);
@@ -35,7 +29,7 @@ export default function CountdownSlide() {
   return (
     <section
       ref={sectionRef}
-      className="relative w-full overflow-hidden bg-[#fdf0f1]"
+      className="relative h-svh w-full overflow-hidden bg-[#fdf0f1]"
       aria-label="Save the date"
     >
       <video
@@ -44,10 +38,9 @@ export default function CountdownSlide() {
         loop
         playsInline
         preload="auto"
-        className="block h-auto w-full"
+        className="block h-full w-full object-cover"
       />
 
-      {/* Countdown Hari / Jam / Menit / Detik — di dalam border video */}
       <div
         aria-live="polite"
         aria-label={`Countdown menuju ${WEDDING.dateLabel}`}
