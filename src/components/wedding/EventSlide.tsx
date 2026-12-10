@@ -44,7 +44,7 @@ export default function EventSlide({
       <img
         src={src}
         alt={alt}
-        loading="lazy"
+        loading="eager"
         width={imgWidth}
         height={imgHeight}
         className="block h-auto w-full select-none"
