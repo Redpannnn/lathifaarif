@@ -25,7 +25,7 @@ export default function WeddingRoot() {
       fallback={
         <div className="flex min-h-svh items-center justify-center bg-[#fdf0f1]">
           <p className="animate-pulse font-script text-3xl text-[#9d5c63]">
-            Maestro &amp; Farida
+            Lathifa &amp; Arif
           </p>
         </div>
       }
