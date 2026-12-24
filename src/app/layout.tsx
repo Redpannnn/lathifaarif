@@ -3,14 +3,14 @@ import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
 
 export const metadata: Metadata = {
-  title: "The Wedding of Maestro & Farida",
+  title: "The Wedding of Lathifa & Arif",
   description:
-    "Undangan pernikahan Maestro Ade Pratama & Farida Septiani — Selasa, 27 Juli 2027, Watukebo, Wongsorejo, Banyuwangi.",
-  keywords: ["undangan pernikahan", "wedding invitation", "Maestro & Farida"],
+    "Undangan pernikahan Lathifa & Arif — Selasa, 16 Maret 2027, Jl. Supriyadi, RT 10, RW O2, Ds. Margoagung, Kec Sumberrejo, Kab Bojonegoro, Jawa Timur",
+  keywords: ["undangan pernikahan", "wedding invitation", "Lathifa & Arif"],
   openGraph: {
-    title: "The Wedding of Maestro & Farida",
+    title: "The Wedding of Lathifa & Arif",
     description:
-      "Undangan pernikahan Maestro Ade Pratama & Farida Septiani — Selasa, 27 Juli 2027.",
+      "Undangan pernikahan Lathifa & Arif — Selasa, 16 Maret 2027.",
     type: "website",
   },
 };
