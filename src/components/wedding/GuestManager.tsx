@@ -94,7 +94,7 @@ function buildInviteMessage(name: string, url: string) {
   return [
     "Assalamu’alaikum Warahmatullahi Wabarakatuh.",
     "",
-    `Dengan memohon rahmat dan ridho Allah SWT, serta tanpa mengurangi rasa hormat, melalui pesan ini kami bermaksud mengundang Bapak/Ibu/Saudara/i ${name} untuk berkenan hadir dalam acara pernikahan kami.`,
+    `Dengan memohon rahmat dan ridho Allah SWT, serta tanpa mengurangi rasa hormat, melalui pesan ini kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk berkenan hadir dalam acara pernikahan kami.`,
     "",
     "Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan meluangkan waktu untuk hadir serta turut memberikan doa restu bagi perjalanan baru kami.",
     "",
@@ -108,7 +108,7 @@ function buildInviteMessage(name: string, url: string) {
     "Wassalamu’alaikum Warahmatullahi Wabarakatuh.",
     "",
     "Hormat kami,",
-    "Muhammad Arif Dimyati & Siti Lathifatur Rohmah🤍",
+    "Lathifa & Arif🤍",
   ].join("\n");
 }
 
