@@ -8,11 +8,9 @@ import {
   Copy,
   Download,
   Eye,
-  EyeOff,
   Heart,
   HelpCircle,
   Link2,
-  Loader2,
   MessageCircleHeart,
   Pencil,
   Search,
@@ -93,20 +91,24 @@ function parseGuestLines(text: string): { name: string; code?: string }[] {
  * Edit teks template langsung di sini bila perlu.
  */
 function buildInviteMessage(name: string, url: string) {
-  const couple = `${WEDDING.groomFull} & ${WEDDING.brideFull}`;
   return [
-    "Assalamualaikum Wr. Wb",
+    "Assalamu’alaikum Warahmatullahi Wabarakatuh.",
     "",
-    `Dengan memohon Rahmat dan Ridho Allah SWT, dan tanpa mengurangi rasa hormat kami, melalui media sosial ini kami *${couple}* mengundang Bapak/Ibu/Saudara/i ${name} untuk berkenan hadir di acara pernikahan kami.`,
+    `Dengan memohon rahmat dan ridho Allah SWT, serta tanpa mengurangi rasa hormat, melalui pesan ini kami bermaksud mengundang Bapak/Ibu/Saudara/i ${name} untuk berkenan hadir dalam acara pernikahan kami.`,
+    "",
+    "Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan meluangkan waktu untuk hadir serta turut memberikan doa restu bagi perjalanan baru kami.",
     "",
     "Detail Acara:",
     `Link undangan: ${url}`,
     "",
-    "Merupakan suatu kehormatan dan kebahagiaan jika Anda bersedia hadir dan turut memberikan doa restu untuk kami.",
+    "Besar harapan kami atas kehadiran dan doa tulus dari Bapak/Ibu/Saudara/i. Semoga Allah SWT senantiasa melimpahkan keberkahan dan kebaikan kepada kita semua.",
     "",
-    `Terima kasih kami sampaikan kepada Bapak/Ibu/Saudara/i ${name}.`,
+    "Atas perhatian dan doa restunya, kami mengucapkan terima kasih.",
     "",
-    "Wassalamualaikum Wr. Wb",
+    "Wassalamu’alaikum Warahmatullahi Wabarakatuh.",
+    "",
+    "Hormat kami,",
+    "Muhammad Arif Dimyati & Siti Lathifatur Rohmah🤍",
   ].join("\n");
 }
 
@@ -127,7 +129,7 @@ export default function GuestManager() {
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState("");
   const [saving, setSaving] = useState(false);
-  const [showCode, setShowCode] = useState(true);
+  const showCode = true;
 
   const [addOpen, setAddOpen] = useState(false);
   const [addText, setAddText] = useState("");
@@ -158,7 +160,6 @@ export default function GuestManager() {
     load();
   }, [load]);
 
-  // Hasil parsing textarea "Tambah Tamu" (dipakai untuk preview jumlah)
   const addGuests = useMemo(() => parseGuestLines(addText), [addText]);
 
   const filtered = useMemo(() => {
@@ -263,7 +264,6 @@ export default function GuestManager() {
     }
   };
 
-  // Salin link personal tamu: https://domain/?to=kode
   const copyLink = async (guest: Guest) => {
     const url = `${window.location.origin}/?to=${guest.code}`;
     try {
@@ -274,7 +274,6 @@ export default function GuestManager() {
     }
   };
 
-  // Tombol "Salin" — salin pesan undangan lengkap (template + link tamu)
   const copyInvite = async (guest: Guest) => {
     const url = `${window.location.origin}/?to=${guest.code}`;
     try {
@@ -287,7 +286,6 @@ export default function GuestManager() {
     }
   };
 
-  // Unduh CSV daftar tamu (nama, kode, link) — praktis buat sebar via WA
   const exportCsv = () => {
     const header = "Nama,Kode,Link Undangan";
     const lines = filtered.map(
@@ -314,6 +312,225 @@ export default function GuestManager() {
         <header className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#a5606a] via-[#8a4e55] to-[#5e2a33] p-6 text-white shadow-xl shadow-[#5e2a33]/25 md:p-10">
           <Heart
             aria-hidden
+            className="pointer-events-none absolute -right-8 -top-10 h-44 w-44 rotate-12 text-white/10"
+          />
+          <Heart
+            aria-hidden
+            className="pointer-events-none absolute -bottom-12 left-1/3 h-32 w-32 text-white/[0.07]"
+          />
+          <div className="relative flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
+            <div>
+              <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.32em] text-white/70">
+                <CalendarDays className="h-4 w-4" aria-hidden />
+                Guest Manager
+              </p>
+              <h1 className="mt-3 font-script text-5xl leading-tight md:text-6xl">
+                {WEDDING.couple}
+              </h1>
+              <p className="mt-2 text-sm text-white/85">
+                {WEDDING.dateLabel} &bull; {WEDDING.timeLabel} &bull;{" "}
+                {WEDDING.address}
+              </p>
+            </div>
+            <a
+              href="/"
+              className="inline-flex w-fit items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#8a4e55] shadow-lg transition hover:scale-[1.03] hover:bg-rose-50 active:scale-95"
+            >
+              <Eye className="h-4 w-4" aria-hidden />
+              Lihat Undangan
+            </a>
+          </div>
+        </header>
+
+        {/* ── Statistik ── */}
+        <section
+          aria-label="Statistik RSVP"
+          className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-5"
+        >
+          <StatCard
+            label="Total Tamu"
+            value={guests.length}
+            icon={Users}
+            tone="rose"
+          />
+          <StatCard
+            label="Konfirmasi Hadir"
+            value={stats.hadir}
+            sub={`${stats.orangHadir} orang`}
+            icon={CheckCircle2}
+            tone="plain"
+          />
+          <StatCard
+            label="Tidak Hadir"
+            value={stats.tidak}
+            icon={XCircle}
+            tone="red"
+          />
+          <StatCard
+            label="Masih Ragu"
+            value={stats.ragu}
+            icon={HelpCircle}
+            tone="amber"
+          />
+        </section>
+
+        {/* ── Tabs ── */}
+        <Tabs defaultValue="tamu" className="mt-8">
+          <TabsList className="grid h-12 w-full grid-cols-2 rounded-full border border-[#9d5c63]/20 bg-white/70 p-1 backdrop-blur">
+            <TabsTrigger
+              value="tamu"
+              className="rounded-full text-sm font-medium data-[state=active]:bg-[#9d5c63] data-[state=active]:text-white"
+            >
+              <Users className="mr-1.5 h-4 w-4" aria-hidden />
+              Daftar Tamu ({guests.length})
+            </TabsTrigger>
+            <TabsTrigger
+              value="rsvp"
+              className="rounded-full text-sm font-medium data-[state=active]:bg-[#9d5c63] data-[state=active]:text-white"
+            >
+              <MessageCircleHeart className="mr-1.5 h-4 w-4" aria-hidden />
+              RSVP &amp; Doa ({rsvps.length})
+            </TabsTrigger>
+          </TabsList>
+
+          {/* ── Tab Daftar Tamu ── */}
+          <TabsContent value="tamu" className="mt-5">
+            <div className="rounded-[1.75rem] border border-[#9d5c63]/15 bg-white/80 shadow-sm backdrop-blur">
+              {/* Toolbar */}
+              <div className="flex flex-col gap-3 border-b border-[#9d5c63]/10 p-4 sm:flex-row sm:items-center sm:justify-between md:p-5">
+                <div className="relative sm:w-72">
+                  <Search
+                    className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#c49aa0]"
+                    aria-hidden
+                  />
+                  <Input
+                    value={search}
+                    onChange={(e) => setSearch(e.target.value)}
+                    placeholder="Cari nama atau kode..."
+                    aria-label="Cari tamu"
+                    className="rounded-full border-[#9d5c63]/25 bg-white pl-9 focus-visible:ring-[#9d5c63]/40"
+                  />
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  <Button
+                    onClick={exportCsv}
+                    disabled={guests.length === 0}
+                    variant="outline"
+                    className="gap-2 rounded-full border-[#9d5c63]/30 text-[#9d5c63] hover:bg-[#9d5c63]/10"
+                  >
+                    <Download className="h-4 w-4" aria-hidden />
+                    CSV
+                  </Button>
+                  <Button
+                    onClick={() => {
+                      setAddText("");
+                      setAddOpen(true);
+                    }}
+                    className={`gap-2 rounded-full ${ROSE.solid} ${ROSE.hover} shadow-md shadow-[#9d5c63]/30`}
+                  >
+                    <UserPlus className="h-4 w-4" aria-hidden />
+                    Tambah Tamu
+                  </Button>
+                </div>
+              </div>
+
+              {/* Daftar tamu — card list */}
+              <div className="guest-scroll max-h-[520px] overflow-y-auto p-3 md:p-4">
+                {loading ? (
+                  <div className="space-y-3">
+                    {Array.from({ length: 4 }).map((_, i) => (
+                      <Skeleton key={i} className="h-[72px] rounded-2xl" />
+                    ))}
+                  </div>
+                ) : filtered.length === 0 ? (
+                  <div className="flex flex-col items-center justify-center gap-3 py-14 text-center">
+                    <span className="flex h-14 w-14 items-center justify-center rounded-full bg-[#9d5c63]/10 text-[#9d5c63]">
+                      <Users className="h-6 w-6" aria-hidden />
+                    </span>
+                    <p className="font-medium text-[#7d4653]">
+                      {search ? "Tidak ada hasil pencarian" : "Belum ada tamu"}
+                    </p>
+                    <p className="max-w-xs text-sm text-[#a5767f]">
+                      {search
+                        ? "Coba kata kunci lain."
+                        : "Klik “Tambah Tamu” untuk membuat link undangan personal."}
+                    </p>
+                  </div>
+                ) : (
+                  <ul className="space-y-2.5">
+                    {filtered.map((g) => (
+                      <li
+                        key={g.id}
+                        className="group flex items-center gap-3 rounded-2xl border border-[#9d5c63]/12 bg-white px-4 py-3 transition hover:border-[#9d5c63]/35 hover:shadow-md hover:shadow-[#9d5c63]/10"
+                      >
+                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#a5606a] to-[#8a4e55] text-base font-semibold text-white">
+                          {g.name.slice(0, 1).toUpperCase()}
+                        </span>
+                        <div className="min-w-0 flex-1">
+                          <p className="truncate font-semibold text-[#5e2a33]">
+                            {g.name}
+                          </p>
+                          <div className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-[#a5767f]">
+                            {showCode && (
+                              <code className="rounded-md bg-[#9d5c63]/10 px-1.5 py-0.5 font-mono text-[11px] font-medium text-[#9d5c63]">
+                                {g.code}
+                              </code>
+                            )}
+                            <span className="inline-flex items-center gap-1 max-sm:hidden">
+                              <Link2 className="h-3 w-3" aria-hidden />/?to=
+                              {g.code}
+                            </span>
+                            <span>&bull; {fmtDate(g.createdAt)}</span>
+                          </div>
+                        </div>
+                        <div className="flex shrink-0 items-center gap-1">
+                          <IconBtn
+                            title="Salin pesan undangan (WhatsApp)"
+                            onClick={() => copyInvite(g)}
+                          >
+                            <Copy className="h-4 w-4" aria-hidden />
+                          </IconBtn>
+                          <IconBtn
+                            title="Salin link personal"
+                            onClick={() => copyLink(g)}
+                          >
+                            <Link2 className="h-4 w-4" aria-hidden />
+                          </IconBtn>
+                          <IconBtn
+                            title="Edit tamu"
+                            onClick={() => openEdit(g)}
+                          >
+                            <Pencil className="h-4 w-4" aria-hidden />
+                          </IconBtn>
+                          <IconBtn
+                            title="Hapus tamu"
+                            danger
+                            onClick={() => setDeleteTarget(g)}
+                          >
+                            <Trash2 className="h-4 w-4" aria-hidden />
+                          </IconBtn>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </div>
+          </TabsContent>
+
+          {/* ── Tab RSVP & Doa ── */}
+          <TabsContent value="rsvp" className="mt-5">
+            <div className="rounded-[1.75rem] border border-[#9d5c63]/15 bg-white/80 shadow-sm backdrop-blur">
+              <div className="border-b border-[#9d5c63]/10 p-4 md:p-5">
+                <p className="text-sm text-[#7d4653]">
+                  Semua ucapan &amp; konfirmasi yang dikirim tamu lewat
+                  undangan tampil di sini dan langsung muncul di website.
+                </p>
+              </div>
+              <div className="guest-scroll max-h-[520px] overflow-y-auto p-3 md:p-4">
+                {loading ? (
+                  <div className="space-y-3">
+                    {dden
             className="pointer-events-none absolute -right-8 -top-10 h-44 w-44 rotate-12 text-white/10"
           />
           <Heart
