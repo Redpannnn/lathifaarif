@@ -6,7 +6,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Copy,
-  Eye,
   EyeOff,
   Gift,
   Heart,
@@ -48,6 +47,15 @@ export default function GalleryGiftSlide() {
       toast.success(`Nomor ${platform} disalin`, { description: account });
     } catch {
       toast.error("Gagal menyalin nomor", { description: account });
+    }
+  };
+
+  const copyAddress = async () => {
+    try {
+      await navigator.clipboard.writeText(GIFT_ADDRESS);
+      toast.success("Alamat kirim kado disalin", { description: GIFT_ADDRESS });
+    } catch {
+      toast.error("Gagal menyalin alamat", { description: GIFT_ADDRESS });
     }
   };
 
@@ -173,51 +181,62 @@ export default function GalleryGiftSlide() {
           {/* Daftar rekening — bisa hide/unhide */}
           {showGift && (
             <>
-            <ul className="animate-fade-in mt-6 space-y-3 text-left">
-              {GIFTS.map((g, i) => (
-                <li
-                  key={`${g.platform}-${i}`}
-                  className="flex items-center gap-3 rounded-2xl border border-[#9d5c63]/20 bg-[#fdf4f5] px-4 py-3"
-                >
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#9d5c63]/10 text-lg font-semibold text-[#9d5c63]">
-                    {g.platform.slice(0, 1)}
-                  </span>
+              <ul className="animate-fade-in mt-6 space-y-3 text-left">
+                {GIFTS.map((g, i) => (
+                  <li
+                    key={`${g.platform}-${i}`}
+                    className="flex items-center gap-3 rounded-2xl border border-[#9d5c63]/20 bg-[#fdf4f5] px-4 py-3"
+                  >
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#9d5c63]/10 text-lg font-semibold text-[#9d5c63]">
+                      {g.platform.slice(0, 1)}
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      <p className="text-xs font-semibold uppercase tracking-wide text-[#b58f96]">
+                        {g.platform}
+                      </p>
+                      <p className="truncate text-[15px] font-semibold tabular-nums text-[#7d4653]">
+                        {g.account}
+                      </p>
+                      <p className="truncate text-xs text-[#7d4653]/70">
+                        a.n. {g.holder}
+                      </p>
+                    </div>
+                    <Button
+                      variant="outline"
+                      size="icon"
+                      aria-label={`Salin nomor ${g.platform}`}
+                      onClick={() => copyAccount(g.account, g.platform)}
+                      className="h-9 w-9 shrink-0 rounded-full border-[#9d5c63]/30 text-[#9d5c63] hover:bg-[#9d5c63] hover:text-white"
+                    >
+                      <Copy className="h-4 w-4" aria-hidden />
+                    </Button>
+                  </li>
+                ))}
+              </ul>
+
+              {/* Alamat kirim kado fisik (dari config GIFT_ADDRESS) */}
+              {GIFT_ADDRESS && (
+                <div className="animate-fade-in mt-4 flex items-start gap-3 rounded-2xl border border-[#9d5c63]/20 bg-[#fdf4f5] px-4 py-3 text-left">
                   <div className="min-w-0 flex-1">
-                    <p className="text-xs font-semibold uppercase tracking-wide text-[#b58f96]">
-                      {g.platform}
+                    <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-[#b58f96]">
+                      <MapPin className="h-3.5 w-3.5" aria-hidden />
+                      Alamat Kirim Kado
                     </p>
-                    <p className="truncate text-[15px] font-semibold tabular-nums text-[#7d4653]">
-                      {g.account}
-                    </p>
-                    <p className="truncate text-xs text-[#7d4653]/70">
-                      a.n. {g.holder}
+                    <p className="mt-1.5 text-sm leading-relaxed text-[#7d4653]">
+                      {GIFT_ADDRESS}
                     </p>
                   </div>
                   <Button
                     variant="outline"
                     size="icon"
-                    aria-label={`Salin nomor ${g.platform}`}
-                    onClick={() => copyAccount(g.account, g.platform)}
-                    className="h-9 w-9 shrink-0 rounded-full border-[#9d5c63]/30 text-[#9d5c63] hover:bg-[#9d5c63] hover:text-white"
+                    aria-label="Salin alamat kirim kado"
+                    onClick={copyAddress}
+                    className="mt-0.5 h-9 w-9 shrink-0 rounded-full border-[#9d5c63]/30 text-[#9d5c63] hover:bg-[#9d5c63] hover:text-white"
                   >
                     <Copy className="h-4 w-4" aria-hidden />
                   </Button>
-                </li>
-              ))}
-            </ul>
-
-            {/* Alamat kirim kado fisik (dari config GIFT_ADDRESS) */}
-            {GIFT_ADDRESS && (
-              <div className="animate-fade-in mt-4 rounded-2xl border border-[#9d5c63]/20 bg-[#fdf4f5] px-4 py-3 text-left">
-                <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-[#b58f96]">
-                  <MapPin className="h-3.5 w-3.5" aria-hidden />
-                  Alamat Kirim Kado
-                </p>
-                <p className="mt-1.5 text-sm leading-relaxed text-[#7d4653]">
-                  {GIFT_ADDRESS}
-                </p>
-              </div>
-            )}
+                </div>
+              )}
             </>
           )}
 
