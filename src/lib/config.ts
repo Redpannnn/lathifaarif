@@ -74,10 +74,11 @@ export type Gift = {
 };
 
 export const GIFTS: Gift[] = [
-  { platform: "BRI", account: "2218 0100 6379 505", holder: "Lathifa" },
-  { platform: "ShopeePay", account: "085336942079", holder: "faaa.fa" },
-  { platform: "DANA", account: "085336942079", holder: "Siti Latifatur Rohmah" },
-  { platform: "OVO", account: "085336942079", holder: "Lathifa" },
+  {
+    platform: "ShopeePay / OVO / DANA",
+    account: "085336942079",
+    holder: "Lathifa",
+  },
   { platform: "Gopay", account: "089660040206", holder: "Lathifa" },
 ];
 
